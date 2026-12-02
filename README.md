@@ -28,9 +28,7 @@ evaluation, and reproducible computational experiments.
   with UNC faculty investigating how analytical and AI-assisted tools may help
   people improve decision-making skills.
 
-- **Robust-reference divergence profiles** — independent methodological
-  research on statistical sensitivity analysis, experimental validation, and
-  reproducible manuscript development.
+- **Robust-reference distance-profile correlation** — with Johan F. Hoorn, I study how fitting reference levels affects inference for the correlation between absolute deviations. [arXiv preprint](https://arxiv.org/abs/2612.00297)
 
 ## Selected Projects
 
@@ -38,15 +36,19 @@ evaluation, and reproducible computational experiments.
 |---|---|---|
 | [Asymmetric Information Puzzles](https://github.com/Y36366363/Asymmetric_Information_Puzzles) | Strategic AI evaluation and cross-game transfer | Active research |
 | [Mafia Werewolf Lab](https://github.com/Y36366363/Mafia_Werewolf_Lab) | Strategic communication and team coordination in hidden-role games | Active research |
+| [ρ_P](https://github.com/Y36366363/rho_p) | Inference for robust-reference distance-profile correlation | [arXiv:2612.00297](https://arxiv.org/abs/2612.00297) |
 | [Population Sandbox](https://github.com/Y36366363/Population_simu) | Housing, childcare, and fertility with household simulation | Research scoping |
 | [Psycho Agent](https://github.com/Y36366363/Psycho_Agent) | Safety-bounded human–AI support with synthetic evaluation | Exploratory research |
 | [Mahjong Card Reader](https://github.com/Y36366363/Mahjong_card_reader) | Multilingual Riichi Mahjong analysis, scoring, and gameplay | Engineering showcase |
-| [ρ_P](https://github.com/Y36366363/rho_p) | Robust-reference divergence profiles and statistical sensitivity analysis | Manuscript development |
 
 More detailed project descriptions and demos are available on my
 [project portfolio](https://y36366363.github.io/projects.html).
 
-## Publication
+## Publications and Preprints
+
+**Jialiang Yao** and Johan F. Hoorn.
+“Inference for robust-reference distance-profile correlation: regular theory and finite-sample behavior.”
+[arXiv:2612.00297 [stat.ME]](https://arxiv.org/abs/2612.00297), 2026.
 
 Yang Zhu, Wenxi Wang, Tinglong Chen, Ruiwen Liu, **Jialiang Yao**, et al.
 “Evolving dynamics of tuberculosis and emerging HIV co-infection in China:
