@@ -35,7 +35,7 @@ evaluation, and reproducible computational experiments.
 | Project | Focus | Current stage |
 |---|---|---|
 | [Asymmetric Information Puzzles](https://github.com/Y36366363/Asymmetric_Information_Puzzles) | Strategic AI evaluation and cross-game transfer | Active research |
-| [Mafia Werewolf Lab](https://github.com/Y36366363/Mafia_Werewolf_Lab) | Strategic communication and team coordination in hidden-role games | Active research |
+| [Mafia Werewolf Lab](https://github.com/Y36366363/Mafia_Werewolf_Lab) | Strategic communication and team coordination in hidden-role games | Active research · [arXiv:2612.20800](https://arxiv.org/abs/2612.20800) |
 | [ρ_P](https://github.com/Y36366363/rho_p) | Inference for robust-reference distance-profile correlation | [arXiv:2612.00297](https://arxiv.org/abs/2612.00297) |
 | [Population Sandbox](https://github.com/Y36366363/Population_simu) | Housing, childcare, and fertility with household simulation | Research scoping |
 | [Psycho Agent](https://github.com/Y36366363/Psycho_Agent) | Safety-bounded human–AI support with synthetic evaluation | Exploratory research |
@@ -45,6 +45,10 @@ More detailed project descriptions and demos are available on my
 [project portfolio](https://y36366363.github.io/projects.html).
 
 ## Publications and Preprints
+
+**Jialiang Yao**. “Strategic Imitation of Public Votes in a Hidden-Role Game.”
+[arXiv:2612.20800 [cs.MA]](https://arxiv.org/abs/2612.20800), 2026.
+In a 16-player Mafia simulation, checking both public nominations and votes helped the town when the mafia copied only one action. When it copied both, all three checking rules produced the same winners in the tested games.
 
 **Jialiang Yao** and Johan F. Hoorn.
 “Inference for robust-reference distance-profile correlation: regular theory and finite-sample behavior.”
